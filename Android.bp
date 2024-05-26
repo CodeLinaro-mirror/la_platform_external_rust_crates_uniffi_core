@@ -20,8 +20,8 @@ rust_library {
     host_supported: true,
     crate_name: "uniffi_core",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.26.1",
-    srcs: ["src/lib.rs"],
+    cargo_pkg_version: "0.27.1",
+    crate_root: "src/lib.rs",
     edition: "2021",
     features: ["default"],
     rustlibs: [
@@ -48,8 +48,8 @@ rust_test {
     host_supported: true,
     crate_name: "uniffi_core",
     cargo_env_compat: true,
-    cargo_pkg_version: "0.26.1",
-    srcs: ["src/lib.rs"],
+    cargo_pkg_version: "0.27.1",
+    crate_root: "src/lib.rs",
     test_suites: ["general-tests"],
     auto_gen_config: true,
     test_options: {
