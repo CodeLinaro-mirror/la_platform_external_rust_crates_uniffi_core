@@ -64,7 +64,7 @@ pub mod deps {
 
 mod panichook;
 
-const PACKAGE_VERSION: &str = "0.27.1";
+const PACKAGE_VERSION: &str = env!("CARGO_PKG_VERSION");
 
 // For the significance of this magic number 10 here, and the reason that
 // it can't be a named constant, see the `check_compatible_version` function.
